@@ -1,0 +1,20 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Outfit", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  --color-brand-blue-dark: #07172F;
+  --color-brand-blue: #0F2C59;
+  --color-brand-blue-light: #1A4482;
+  --color-brand-gold: #FBB034;
+  --color-brand-gold-dark: #EFA81C;
+}
+
+@layer base {
+  body {
+    background-color: #07172F;
+    color: #F8FAFC;
+    font-family: var(--font-sans);
+  }
+}
